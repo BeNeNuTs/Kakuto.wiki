@@ -7,3 +7,6 @@ Welcome to the Kakuto wiki!
 [Characters template](https://docs.google.com/spreadsheets/d/1bWhHDFcA1YwtrSt0Et0KV5Zc-ONEkXZy2J3BpqwZkD0/edit#gid=1335029723)
 
 [Story](https://github.com/BeNeNuTs/Kakuto/wiki/Story)
+
+
+[Report a bug](https://github.com/BeNeNuTs/Kakuto/issues)
